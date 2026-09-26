@@ -1,7 +1,9 @@
 /AR/AiArAssistant
 /AR/AAA
+/AR/Docs
 /AI/LocalLLM
 /AI/command_manager
 /AI/AAAHost
 key.json
 .vscode
+.claude
