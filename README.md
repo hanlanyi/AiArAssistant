@@ -35,8 +35,8 @@ around, they follow. An agent away on a task flies back to its slot afterward.
 
 ## Design choices
 
-- **Local model, no cloud.** Every agent calls an OpenAI-compatible endpoint served by LM Studio
-  on a PC in the same LAN (default model `qwen/qwen3.6-35b-a3b`, port `1234`). You can retype
+- **Local model, no cloud.** Every agent calls an OpenAI-compatible endpoint served by Unsloth
+  Studio running **Gemma 4 31B** on a machine in the same LAN. You can retype
   the endpoint inside the headset.
 - **Unity is the runtime.** Agents, tools, prompts and memory all live in the Unity 6 client.
   No Python server sits in the loop.
@@ -60,12 +60,11 @@ as a live PlayMode end-to-end test suite.
 Start_AAA_Showcase.bat
 ```
 
-The launcher starts LM Studio and loads the model, builds the Windows player if needed, and
-opens the window. Controls: `V` camera · `P` panel · `Space` pause · `N` next · `R` replay.
+The launcher builds the Windows player if needed and opens the window. Controls: `V` camera · `P` panel · `Space` pause · `N` next · `R` replay.
 
 ## Stack
 
-Unity 6 (URP) · Meta XR SDK / MR Utility Kit · Meta Quest (Android) · LM Studio · OpenAI-compatible
+Unity 6 (URP) · Meta XR SDK / MR Utility Kit · Meta Quest (Android) · Unsloth Studio + Gemma 4 31B · OpenAI-compatible
 chat API · scripted build-and-deploy over `adb` · EditMode + PlayMode tests.
 
 ## History
